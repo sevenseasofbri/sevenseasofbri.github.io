@@ -126,6 +126,10 @@
       {
         "label": "pdf",
         "url": "papers/EDGEWIZARD26.pdf"
+      },
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2611.40625"
       }
     ]
   }
